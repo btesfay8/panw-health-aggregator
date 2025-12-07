@@ -1,0 +1,15 @@
+[
+    {
+      "sleep_start": "2023-10-01T07:50:00Z",
+      "hours_slept": 7.0
+    },
+    {
+      "sleep_start": "2023-10-02T06:40:00Z",
+      "hours_slept": 5.2
+    },
+    {
+      "sleep_start": "2023-10-03T08:10:00Z",
+      "hours_slept": 4.8
+    }
+]
+  

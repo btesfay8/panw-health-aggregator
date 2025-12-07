@@ -1,0 +1,18 @@
+[
+    {
+      "workout_time": "2023-10-01 18:00:00 PST",
+      "calories_burned": 450,
+      "workout_type": "cardio"
+    },
+    {
+      "workout_time": "2023-10-01 23:30:00 PST",
+      "calories_burned": 300,
+      "workout_type": "strength"
+    },
+    {
+      "workout_time": "2023-10-03 17:00:00 PST",
+      "calories_burned": 500,
+      "workout_type": "cycling"
+    }
+]
+  
